@@ -12,6 +12,9 @@ public class SeleniumExample {
             Process process = Runtime.getRuntime().exec("cmd /c C:\\Program Files (x86)\\LeiGod_Acc\\leigod_launcher.exe");
         } catch (IOException e) {
             e.printStackTrace();
+            System.out.println("hhhh");
+            System.out.println("hhhh");
+            System.out.println("hhhh");
         }
 
 
