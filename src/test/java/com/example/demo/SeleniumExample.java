@@ -14,7 +14,6 @@ public class SeleniumExample {
             e.printStackTrace();
             System.out.println("hhhh");
             System.out.println("hhhh");
-            System.out.println("hhhh");
         }
 
 
